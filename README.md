@@ -1,5 +1,7 @@
 # Scale-to-zero WebSockets & SSE on Gregale
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/scale-to-zero-websockets)
+
 Hold thousands of idle browser or mobile WebSocket / SSE connections open while
 your backend stays parked at `$0` compute.
 
