@@ -1,0 +1,15 @@
+{
+  "name": "scale-to-zero-websockets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable WebSocket and SSE app using Gregale Managed Realtime so idle connections stay open at $0 compute.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
