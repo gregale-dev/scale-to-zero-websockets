@@ -73,6 +73,13 @@ To rotate `CALLBACK_TOKEN` without dropping callbacks, temporarily accept both
 tokens via comma-separated `CALLBACK_TOKENS="new_token,old_token"` before updating
 the endpoint's callback token and removing the old secret.
 
+## Guides
+
+On [gregale.dev](https://gregale.dev):
+
+- [Hold WebSocket and SSE connections while your backend scales to zero](https://gregale.dev/articles/websockets-sse-scale-to-zero)
+- [WebSockets on scale-to-zero platforms compared: Durable Objects, API Gateway, Cloud Run, Fly.io, Vercel](https://gregale.dev/articles/websockets-scale-to-zero-platforms-compared)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
