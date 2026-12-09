@@ -75,10 +75,12 @@ the endpoint's callback token and removing the old secret.
 
 ## Guides
 
-On [gregale.dev](https://gregale.dev):
+On [gregale.dev](https://gregale.dev) and [gregale-dev/benchmarks](https://github.com/gregale-dev/benchmarks):
 
+- [WebSocket & SSE idle cost compared across 8 platforms (reproducible 30-day model)](https://gregale.dev/research/websocket-sse-idle-cost-matrix-2026-12-09) ([reproduction kit](https://github.com/gregale-dev/benchmarks/tree/main/websocket-sse-idle-cost-matrix-2026-12-09))
 - [Hold WebSocket and SSE connections while your backend scales to zero](https://gregale.dev/articles/websockets-sse-scale-to-zero)
 - [WebSockets on scale-to-zero platforms compared: Durable Objects, API Gateway, Cloud Run, Fly.io, Vercel](https://gregale.dev/articles/websockets-scale-to-zero-platforms-compared)
+- [WebSocket & SSE offload compared: Durable Objects Hibernation, Fastly Fanout, Pushpin, API Gateway, and Gregale](https://gregale.dev/articles/websocket-hibernation-fastly-fanout-pushpin-alternatives)
 
 ## License
 
